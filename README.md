@@ -1,7 +1,7 @@
 # AzureDevops
 ## **Module 1: Introduction to DevOps**
 
-**Duration: Week 1**
+**Duration: Day 1**
 
 1. What is Software Development?
 2. What is SDLC?
