@@ -15,3 +15,16 @@
 10. DevOps Engineer Roles and Responsibilities
 11. Introduction to Cloud Computing
 12. Introduction to Microsoft Azure
+
+## ** Module 2: Linux Fundamentals **
+**Duration: Day2**
+1. Introduction to Linux
+2. Linux Architecture
+3. Linux File System
+4. Linux Commands
+5. File and Directory Management
+6. User and Group Management
+7. File Permissions
+8. Process Management
+9. Package Management
+10. Shell Scripting Basics
